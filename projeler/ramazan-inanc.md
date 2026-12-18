@@ -1,4 +1,4 @@
-[Eray Ülgen](https://github.com/ErayUlgen) / Kodpit Teknoloji · Yazılım stajı
+[Eray Ülgen](https://github.com/ErayUlgen/ErayUlgen/blob/main/README.md) / Kodpit Teknoloji · Yazılım stajı  ·  **Türkçe** · [English](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/ramazan-inanc.en.md)
 
 # Ramazan İnanç Hair Art Studio
 
@@ -22,7 +22,7 @@ Müşteri belirli bir uzmanı seçebiliyor ya da **İlk müsait uzman** seçene�
 
 ## İki müşteri aynı saati seçerse
 
-İki kişi aynı uzmanın 14.00 randevusunu aynı anda açabilir. Çevrim içi talepler kaydedilirken aynı zaman aralığı için yalnızca bir kaydın oluşmasını sağladım. Bu durumu PostgreSQL üzerinde iki isteği eşzamanlı gönderen bir testle kontrol ettim.
+İki kişi aynı uzmanın 14.00 randevusunu aynı anda açabilir. Çevrim içi talepler kaydedilirken aynı zaman aralığı için yalnızca bir kaydın oluşmasını sağladım. Salon çalışanı ise gerektiğinde takvime elle çakışan randevu ekleyebiliyor.
 
 ## İptal edilen randevunun yerini doldurmak
 
@@ -30,6 +30,10 @@ Bir randevu iptal edildiğinde salon ekibi açılan saate uygun bekleme listesin
 
 Yönetici bir müşteriye teklif gönderdiğinde sistem o saati **15 dakika** ayırıyor. Müşteri bağlantı üzerinden kabul ederse randevu kesinleşiyor. Süre dolarsa saat yeniden açılıyor ve müşteri başka saatler için listede kalıyor.
 
+## Test sonuçları
+
+**13/13 test geçti.** Sekiz takvim testi hizmet sürelerini, molaları ve uygun başlangıç saatlerini kapsıyor. Beş PostgreSQL testi aynı anda gelen talepleri kontrol ediyor. Aynı uzman ve saat için iki çevrim içi istek gönderildiğinde tek randevu kaydedildi.
+
 **Teknolojiler** · TypeScript, React, Vite, NestJS, Prisma, PostgreSQL, Jest, Playwright
 
-[← Tüm projeler](https://github.com/ErayUlgen) · [Yapay Zeka Destekli Yaşam Koçu →](https://github.com/ErayUlgen/tezcalismasi)
+[← Tüm projeler](https://github.com/ErayUlgen/ErayUlgen/blob/main/README.md) · [Test kapsamı](https://github.com/ErayUlgen/ErayUlgen/blob/main/testler.md) · [Yapay Zeka Destekli Yaşam Koçu →](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/yasam-kocu.md)

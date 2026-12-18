@@ -1,10 +1,10 @@
-[Eray Ülgen](https://github.com/ErayUlgen) / Argede Bilişim Teknolojileri · Yazılım stajı
+[Eray Ülgen](https://github.com/ErayUlgen/ErayUlgen/blob/main/README.md) / Argede Bilişim Teknolojileri · Yazılım stajı  ·  **Türkçe** · [English](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/masora.en.md)
 
 # Masora
 
 **QR menü, ortak sepet ve restoran sipariş yönetimi**
 
-Aynı masadaki üç kişi kendi telefonundan sipariş veriyor. Mutfak tek bir sipariş alıyor. Argede’deki stajımda bu akışın müşteri, servis ve mutfak ekranları arasında tutarlı çalışması için sepet düzenleme, yetki devri ve sipariş takibi üzerinde çalıştım.
+Aynı masadaki üç kişi garson beklemeden QR kodu okutup telefonlarından ortak sepete ürün ekliyor. Mutfağa tek bir sipariş gidiyor. Argede’deki stajımda bu akışın müşteri, servis ve mutfak ekranları arasında tutarlı çalışması için sepet düzenleme, yetki devri ve sipariş takibi üzerinde çalıştım.
 
 ![Masora servis ekranında salon, teras ve bahçe masalarının anlık durumu](../gorseller/masora/salon.png)
 
@@ -34,10 +34,10 @@ Masadaki sorumlu başka birine devir teklif edebiliyor. Karşı taraf kabul eden
 
 Telefon yanıtı alamasa da mutfak siparişi almış olabilir. Ekran önce mevcut işlemin sonucunu sorguluyor. Yeniden göndermek gerekirse aynı işlem kimliğini kullanarak ikinci sipariş oluşmasını önlüyor.
 
-## Nasıl doğruladım?
+## Test sonuçları
 
-Yedi Playwright testiyle ortak sepetteki düzenleme yetkilerini, eşzamanlı değişiklikleri ve taslakların korunmasını kontrol ettim. Ayrı bir testte müşterinin QR kodla masaya katılmasından mutfağın siparişi hazırlamasına, servise ve hesabın kapanmasına kadar tüm süreci çalıştırdım.
+**Yedi senaryo hem Chromium’da hem WebKit’te geçti.** Ortak sepet, siparişi kimin gönderebildiği ve QR kodla katılımdan hesabın kapanmasına kadar sipariş akışı bu kontroller arasında. İlk turda zaman aşımına uğrayan katılımcı testini güncel ekran akışına uyarlayıp tekrar çalıştırdım.
 
 **Teknolojiler** · TypeScript, React, NestJS, PostgreSQL, Prisma, Socket.IO, Playwright
 
-[← Tüm projeler](https://github.com/ErayUlgen) · [ShiftSync →](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/shiftsync.md)
+[← Tüm projeler](https://github.com/ErayUlgen/ErayUlgen/blob/main/README.md) · [Test kapsamı](https://github.com/ErayUlgen/ErayUlgen/blob/main/testler.md) · [ShiftSync →](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/shiftsync.md)

@@ -1,4 +1,4 @@
-[Eray Ülgen](https://github.com/ErayUlgen) / Üniversite projesi
+[Eray Ülgen](https://github.com/ErayUlgen/ErayUlgen/blob/main/README.md) / Üniversite projesi  ·  **Türkçe** · [English](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/shiftsync.en.md)
 
 # ShiftSync
 
@@ -35,8 +35,10 @@ Bir çalışan salı sabahı yerine cuma akşamı çalışmak istiyor. Arkadaş�
 
 Telefon bağlantıyı kaybettiğinde çalışan, son indirilen takvimi sınırlı bir süre görmeye devam edebiliyor. Takas talebi ancak sunucudan yanıt geldikten sonra tamamlanmış görünüyor.
 
-Mesai takibi için **28 otomatik test senaryosu** yazdım. Başka şubeye ait QR kodla giriş, süresi geçmiş kod, aynı vardiyaya ikinci kez giriş ve erken çıkış bu senaryolar arasında.
+## Test sonuçları
+
+**28/28 mesai testi geçti.** Vardiya 09.00’da başlıyorsa 08.49’daki giriş reddediliyor, 08.50’deki giriş kabul ediliyor. Jest ile bu sınırın iki tarafını, aynı vardiyaya ikinci kez girişi, süresi dolmuş QR kodu ve başka şubenin kodunu kontrol ettim.
 
 **Teknolojiler** · TypeScript, React, React Native, Expo, NestJS, PostgreSQL, Prisma, Jest
 
-[← Tüm projeler](https://github.com/ErayUlgen) · [SATIR BACKS →](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/satir-backs.md)
+[← Tüm projeler](https://github.com/ErayUlgen/ErayUlgen/blob/main/README.md) · [Test kapsamı](https://github.com/ErayUlgen/ErayUlgen/blob/main/testler.md) · [SATIR BACKS →](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/satir-backs.md)

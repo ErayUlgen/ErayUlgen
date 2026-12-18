@@ -1,8 +1,10 @@
 # Eray Ülgen
 
+**Türkçe**  ·  [English](https://github.com/ErayUlgen/ErayUlgen/blob/main/README.en.md)  ·  [Test sonuçları](https://github.com/ErayUlgen/ErayUlgen/blob/main/testler.md)
+
 **Yazılım geliştirici** · Web ve mobil uygulamalar · Pamukkale Üniversitesi, Bilgisayar Mühendisliği
 
-Restoranlarda çalışırken aynı masanın siparişini birkaç kişinin birlikte takip etmesinin ne kadar zor olduğunu gördüm. Bugün bu deneyimden yola çıkarak müşterilerin, servis ekibinin ve yöneticilerin birlikte kullandığı yazılımlar geliştiriyorum.
+Garson ve depo sorumlusu olarak çalışırken sipariş takibinin ve vardiya değişikliklerinin ekibi nasıl etkilediğini gördüm. Masora ile mutfak ve servis ekibini aynı siparişte buluşturuyorum. ShiftSync ile çalışanlar vardiya değişikliklerini telefonlarından takip edebiliyor.
 
 ## Seçili projeler
 
@@ -32,9 +34,9 @@ Restoranlarda çalışırken aynı masanın siparişini birkaç kişinin birlikt
       <sub>Next.js · Payload CMS</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ErayUlgen/tezcalismasi"><img src="gorseller/onizleme/yasam-kocu.jpg" width="100%" alt="Yaşam Koçu metin ve fotoğraf giriş ekranı"></a>
+      <a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/yasam-kocu.md"><img src="gorseller/onizleme/yasam-kocu.jpg" width="100%" alt="Yaşam Koçu metin ve fotoğraf giriş ekranı"></a>
       <br>
-      <strong><a href="https://github.com/ErayUlgen/tezcalismasi">Yapay Zeka Destekli Yaşam Koçu</a></strong><br>
+      <strong><a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/yasam-kocu.md">Yapay Zeka Destekli Yaşam Koçu</a></strong><br>
       Kişisel içerik önerileri<br>
       <sub>React · Flutter · Riverpod</sub>
     </td>
@@ -53,10 +55,10 @@ Restoranlarda çalışırken aynı masanın siparişini birkaç kişinin birlikt
   </tr>
 </table>
 
-## Nasıl çalışıyorum?
+## Projelerden üç örnek
 
 - **Eşzamanlı işlemler** · [Masora’da](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/masora.md) bir müşteri ürün eklerken diğerinin yazdığı notun kaybolmasını önledim.
 - **Veri tutarlılığı** · [ShiftSync’te](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/shiftsync.md) iki vardiya atamasını ve yönetici onayını tek bir veritabanı işleminde birleştirdim.
-- **Web ve mobil** · [Lisans tezimde](https://github.com/ErayUlgen/tezcalismasi) sekiz React ekranını ve Flutter uygulamasını geliştirdim.
+- **Web ve mobil** · [Lisans tezimde](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/yasam-kocu.md) sekiz React ekranını ve Flutter uygulamasını geliştirdim.
 
 **Kullandığım araçlar** · TypeScript, Dart, PostgreSQL, Playwright, Jest ve Vitest

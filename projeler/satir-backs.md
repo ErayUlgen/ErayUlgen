@@ -1,4 +1,4 @@
-[Eray Ülgen](https://github.com/ErayUlgen) / Kodpit Teknoloji · Yazılım stajı
+[Eray Ülgen](https://github.com/ErayUlgen/ErayUlgen/blob/main/README.md) / Kodpit Teknoloji · Yazılım stajı  ·  **Türkçe** · [English](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/satir-backs.en.md)
 
 # SATIR BACKS
 
@@ -26,6 +26,10 @@ Ziyaretçi kişi sayısını, tarihi ve saati seçip iletişim bilgilerini bıra
 
 Bağlantı yavaşken aynı talep sunucuya iki kez ulaşabilir. Gönderim daha önce kaydedildiyse önceki sonucu kullanarak ikinci bir kayıt açılmasını önledim. Bağlantı sorunu yaşandığında form alanlarını korudum. Ziyaretçi bilgilerini yeniden yazmadan tekrar deneyebiliyor.
 
+## Test sonuçları
+
+**Menü ve rezervasyon kontrolleri geçti.** Yetkisi olmayan hesapların içerik değiştiremediğini kontrol ettim. Aynı rezervasyon talebini iki kez gönderdiğimde iki yanıtta da aynı referans döndü ve PostgreSQL’de tek kayıt oluştu.
+
 **Teknolojiler** · Next.js, React, TypeScript, Payload CMS, PostgreSQL
 
-[← Tüm projeler](https://github.com/ErayUlgen) · [Ramazan İnanç Hair Art Studio →](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/ramazan-inanc.md)
+[← Tüm projeler](https://github.com/ErayUlgen/ErayUlgen/blob/main/README.md) · [Test kapsamı](https://github.com/ErayUlgen/ErayUlgen/blob/main/testler.md) · [Ramazan İnanç Hair Art Studio →](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/ramazan-inanc.md)

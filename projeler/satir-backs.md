@@ -28,4 +28,4 @@ Bağlantı yavaşken aynı talep sunucuya iki kez ulaşabilir. Gönderim daha ö
 
 **Teknolojiler** · Next.js, React, TypeScript, Payload CMS, PostgreSQL
 
-[← Tüm projeler](https://github.com/ErayUlgen) · [Yapay Zeka Destekli Yaşam Koçu →](https://github.com/ErayUlgen/tezcalismasi)
+[← Tüm projeler](https://github.com/ErayUlgen) · [Ramazan İnanç Hair Art Studio →](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/ramazan-inanc.md)

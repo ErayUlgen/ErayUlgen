@@ -39,6 +39,18 @@ Restoranlarda çalışırken aynı masanın siparişini birkaç kişinin birlikt
       <sub>React · Flutter · Riverpod</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/ramazan-inanc.md"><img src="gorseller/ramazan-inanc/randevu.jpg" width="100%" alt="Ramazan İnanç Hair Art Studio çevrim içi randevu ekranı"></a>
+    </td>
+    <td width="50%" valign="middle">
+      <strong><a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/ramazan-inanc.md">Ramazan İnanç Hair Art Studio</a></strong><br>
+      Randevu takvimi ve bekleme listesi<br>
+      <sub>React · NestJS · PostgreSQL</sub>
+      <p>İki müşteri aynı uzmanı ve saati seçerse ne olur?</p>
+      <a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/ramazan-inanc.md">Randevu sistemini incele →</a>
+    </td>
+  </tr>
 </table>
 
 ## Nasıl çalışıyorum?

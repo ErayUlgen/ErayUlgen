@@ -1,22 +1,50 @@
 # Eray Ülgen
 
-**Web, mobil ve API geliştirme** · Pamukkale Üniversitesi, Bilgisayar Mühendisliği
+**Yazılım geliştirici** · Web ve mobil uygulamalar · Pamukkale Üniversitesi, Bilgisayar Mühendisliği
 
-Bir masada iki kişi aynı anda siparişi değiştirirse ne olur? Bir çalışan vardiyasını devrederken bağlantı koparsa takvimde kim görünür? Restoranlarda çalışırken tanıdığım bu süreçler, bugün geliştirdiğim yazılımlarda ele aldığım sorunlara yön veriyor.
+Restoranlarda çalışırken aynı masanın siparişini birkaç kişinin birlikte takip etmesinin ne kadar zor olduğunu gördüm. Bugün bu deneyimden yola çıkarak müşterilerin, servis ekibinin ve yöneticilerin birlikte kullandığı yazılımlar geliştiriyorum.
 
 ## Seçili projeler
 
-| Proje | Ne geliştirdim? |
-| --- | --- |
-| **[Masora](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/masora.md)** | Aynı masadaki telefonları ortak sepette buluşturan, sipariş yetkisini devredebilen ve bağlantı kesintisinde çift siparişi önleyen akışlar. |
-| **[ShiftSync](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/shiftsync.md)** | Yönetici için haftalık planlama ekranı, çalışan için vardiya takası ve QR kodla mesai takibi. |
-| **[SATIR BACKS](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/satir-backs.md)** | Restoranın menüyü güncelleyip rezervasyon taleplerini tek panelden takip edebildiği web sitesi. |
-| **[Yapay Zeka Destekli Yaşam Koçu](https://github.com/ErayUlgen/tezcalismasi)** | İki kişilik lisans tezi ekibinde metin ve fotoğraf analizine dayalı kişisel öneriler için sekiz React ekranı ve Flutter uygulaması. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/masora.md"><img src="gorseller/masora/salon.png" width="100%" alt="Masora salon, bahçe ve teras planı"></a>
+      <br>
+      <strong><a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/masora.md">Masora</a></strong><br>
+      QR sipariş ve ortak sepet<br>
+      <sub>React · NestJS · Socket.IO</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/shiftsync.md"><img src="gorseller/shiftsync/takvim.png" width="100%" alt="ShiftSync haftalık vardiya çizelgesi"></a>
+      <br>
+      <strong><a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/shiftsync.md">ShiftSync</a></strong><br>
+      Vardiya planlama ve takas<br>
+      <sub>React Native · NestJS · Prisma</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/satir-backs.md"><img src="gorseller/satir-backs/menu.png" width="100%" alt="SATIR BACKS menüsünde öne çıkan yemekler"></a>
+      <br>
+      <strong><a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/satir-backs.md">SATIR BACKS</a></strong><br>
+      Menü ve rezervasyon yönetimi<br>
+      <sub>Next.js · Payload CMS</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ErayUlgen/tezcalismasi"><img src="gorseller/yasam-kocu/analiz.png" width="100%" alt="Yaşam Koçu metin ve fotoğraf giriş ekranı"></a>
+      <br>
+      <strong><a href="https://github.com/ErayUlgen/tezcalismasi">Yapay Zeka Destekli Yaşam Koçu</a></strong><br>
+      Kişisel içerik önerileri<br>
+      <sub>React · Flutter · Riverpod</sub>
+    </td>
+  </tr>
+</table>
 
-İlk üç bağlantı projelerin nasıl çalıştığını anlatır. Lisans tezimin [web arayüzünü](https://github.com/ErayUlgen/tezcalismasi/tree/main/nihaitezweb/client/src/pages) ve [mobil uygulamasını](https://github.com/ErayUlgen/tezcalismasi/tree/main/nihaitezmobil/lib/features) koduyla birlikte inceleyebilirsin.
+## Nasıl çalışıyorum?
 
-## Kullandığım teknolojiler
+- **Eşzamanlı işlemler** · [Masora’da](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/masora.md) bir müşteri ürün eklerken diğerinin yazdığı notun kaybolmasını önledim.
+- **Veri tutarlılığı** · [ShiftSync’te](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/shiftsync.md) iki vardiya atamasını ve yönetici onayını tek bir veritabanı işleminde birleştirdim.
+- **Web ve mobil** · [Lisans tezimde](https://github.com/ErayUlgen/tezcalismasi) sekiz React ekranını ve Flutter uygulamasını geliştirdim.
 
-- **Web ve mobil** — TypeScript, React, Next.js, React Native, Dart ve Flutter
-- **Sunucu ve veri** — Node.js, NestJS, PostgreSQL, Prisma ve Socket.IO
-- **Test** — Playwright, Jest ve Vitest
+**Kullandığım araçlar** · TypeScript, Dart, PostgreSQL, Playwright, Jest ve Vitest

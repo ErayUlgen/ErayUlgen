@@ -1,30 +1,42 @@
+[Eray Ülgen](https://github.com/ErayUlgen) / Üniversite projesi
+
 # ShiftSync
 
-**Vardiya planlama ve mesai takibi**  
-[Eray Ülgen](https://github.com/ErayUlgen) · Üniversite projesi
+**Vardiya planlama, çalışanlar arası takas ve mesai takibi**
 
-Bir çalışan vardiyasını değiştirmek istiyor. Telefonda talep açıyor, bir ekip arkadaşı değişimi kabul ediyor ve yönetici son kararı veriyor. Bu akış için React ile yönetim ekranlarını, React Native ve Expo ile çalışan uygulamasını geliştirdim.
+Yönetici haftalık planı bilgisayarında hazırlıyor. Çalışan telefonundan vardiyasına bakıyor, gerekirse bir arkadaşıyla takas talebi açıyor. Yönetim panelini React, çalışan uygulamasını React Native ve Expo ile geliştirdim.
 
-## Bir vardiya takası nasıl tamamlanıyor?
+![Vardiya planında çalışanların görevleri, saatleri ve haftanın günleri](../gorseller/shiftsync/takvim.png)
 
-| Aşama | Beklenen davranış |
-| --- | --- |
-| Talep | Aynı vardiya için ikinci bir aktif talep açılmıyor. |
-| Değerlendirme | Yeni çalışanın uygunluğu ve talebin güncel durumu kontrol ediliyor. |
-| Onay | İki çalışanın vardiyası ve talebin durumu birlikte kaydediliyor. |
+*Haftalık plandan bir kesit · Görüntüler uygulamanın yerel sürümünden alındı. Altı çalışan ve 36 vardiyadan oluşan örnek veriler kullanıldı.*
 
-### Üç kayıt, tek işlem
+## Haftalık planı yayımlamak
 
-Bir takasın yarıda kalması bir çalışanı iki vardiyaya atarken diğerini açıkta bırakabilir. NestJS servisinde iki atamayı ve yönetici onayını Prisma üzerinden tek bir PostgreSQL işlemine bağladım. Adımlardan biri başarısız olursa değişikliklerin tamamı geri alınıyor.
+Yönetici şubeyi ve haftayı seçiyor. Önceki haftayı kopyalayabiliyor veya kayıtlı bir şablonla başlayabiliyor. Plan ekranı yayımlanan vardiyaları, bekleyen onayları ve uygunluk sorunlarını ayrı ayrı gösteriyor.
 
-### Bağlantı zayıfsa
+![Yönetim panelinde şube seçimi, yayın durumu, şablonlar ve vardiya planlama araçları](../gorseller/shiftsync/yayin.png)
 
-Mobil uygulama kullanıcının son başarılı okuma sonuçlarını sınırlı süre saklıyor. Bağlantı koptuğunda çalışan en son indirilen takvimi görebiliyor. Değişiklik talebi ise sunucudan onay gelmeden tamamlandı sayılmıyor.
+<details>
+<summary>Altı çalışanın haftalık planını tam boy incele</summary>
 
-### Mesai kontrolleri
+![ShiftSync yönetim ekranında örnek şubenin haftalık vardiya dağılımı](../gorseller/shiftsync/plan.png)
 
-Mesai servisi için 28 otomatik test senaryosu yazdım. Başka şubeye ait QR kodla giriş, süresi dolan kod, aynı vardiyaya ikinci kez giriş ve erken çıkış bunların arasında.
+</details>
+
+## Takasın yarıda kalmasını nasıl önledim?
+
+Bir çalışan salı sabahı yerine cuma akşamı çalışmak istiyor. Arkadaşı kabul ettiğinde iki vardiya için de son kararı yönetici veriyor.
+
+1. Aynı vardiya için ikinci bir açık talep oluşmasını engelledim.
+2. Yönetici onay verirken çalışanların uygunluğunu ve talebin hâlâ geçerli olduğunu kontrol ettim.
+3. İki atamayı ve onay kaydını Prisma ile tek bir PostgreSQL işleminde topladım. Bir adım başarısız olursa iki çalışanın da eski planı korunuyor.
+
+## Bağlantı ve mesai kontrolleri
+
+Telefon bağlantıyı kaybettiğinde çalışan, son indirilen takvimi sınırlı bir süre görmeye devam edebiliyor. Takas talebi ancak sunucudan yanıt geldikten sonra tamamlanmış görünüyor.
+
+Mesai takibi için **28 otomatik test senaryosu** yazdım. Başka şubeye ait QR kodla giriş, süresi geçmiş kod, aynı vardiyaya ikinci kez giriş ve erken çıkış bu senaryolar arasında.
 
 **Teknolojiler** · TypeScript, React, React Native, Expo, NestJS, PostgreSQL, Prisma, Jest
 
-[Diğer çalışmalarım](https://github.com/ErayUlgen)
+[← Tüm projeler](https://github.com/ErayUlgen) · [SATIR BACKS →](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/satir-backs.md)

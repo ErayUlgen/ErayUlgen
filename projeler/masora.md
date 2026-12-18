@@ -1,37 +1,43 @@
+[Eray Ülgen](https://github.com/ErayUlgen) / Argede Bilişim Teknolojileri · Yazılım stajı
+
 # Masora
 
-**QR menü ve restoran sipariş yönetimi**  
-[Eray Ülgen](https://github.com/ErayUlgen) · Argede Bilişim Teknolojileri’nde yazılım stajı
+**QR menü, ortak sepet ve restoran sipariş yönetimi**
 
-Bir masada üç kişi menüyü kendi telefonundan açıyor. Biri yemeğine not yazarken diğeri içecek ekliyor. İkisi de aynı sepeti görüyor. Masora, her kişinin kendi satırını düzenlemesine ve siparişin tek bir kişi tarafından gönderilmesine izin veriyor.
+Aynı masadaki üç kişi kendi telefonundan sipariş veriyor. Mutfak tek bir sipariş alıyor. Argede’deki stajımda bu akışın müşteri, servis ve mutfak ekranları arasında tutarlı çalışması için sepet düzenleme, yetki devri ve sipariş takibi üzerinde çalıştım.
 
-## Masadan mutfağa
+![Masora servis ekranında salon, teras ve bahçe masalarının anlık durumu](../gorseller/masora/salon.png)
 
-| Adım | Kullanıcı ne görüyor? |
-| --- | --- |
-| Katılım | QR kodunu okutan müşteri masanın menüsüne ve ortak sepete ulaşıyor. |
-| Sipariş | Masadakiler ürünlerini ekliyor. Sipariş sorumlusu son kontrolü yapıyor ve siparişi gönderiyor. |
-| Hazırlık | Mutfak ve bar kendi fişlerini takip ediyor. Servis ekibi hazır olan ürünleri ilgili masaya götürüyor. |
-| Kapanış | Personel hesap talebini alıyor. Ödeme restoranın kendi POS cihazında tamamlanıyor. |
+*Servis ekranı · B3’te içecekler hazır. T4’te müşteri hesap istemiş. Servis ekibi iki durumu aynı planda görebiliyor.*
 
-## Staj sırasında çözdüğüm üç sorun
+## Masadaki müşterinin gördüğü adımlar
 
-### Yazarken silinen sipariş notu
+<p align="center">
+  <img src="../gorseller/masora/masa.png" width="31%" alt="Masaya katılma isteği ve sipariş sorumluluğunu devretme seçeneği">
+  <img src="../gorseller/masora/kontrol.png" width="31%" alt="Siparişi göndermeden önce ürünlerin, notların ve tutarın kontrolü">
+  <img src="../gorseller/masora/gecmis.png" width="31%" alt="Sipariş geçmişinde indirim, ikram ve masanın toplam tutarı">
+</p>
 
-Bir müşteri ürün eklediğinde sepetin tamamı güncelleniyordu. Başka bir müşterinin henüz kaydetmediği not bu sırada kaybolabiliyordu. Ekrandaki satırı sepetin genel sürümü yerine ürün satırının sabit kimliğiyle eşleştirdim. Böylece ilgisiz bir güncelleme yazı alanını sıfırlamıyor.
+*Soldan sağa masaya katılım, son kontrol ve sipariş geçmişi. Tutarlar farklı örnek siparişlere ait.*
 
-### Siparişi kimin göndereceği
+## Birlikte sipariş verirken çözdüğüm üç sorun
 
-Masadaki kişi, sipariş sorumluluğunu başka bir müşteriye teklif edebiliyor. Alıcı kabul edene kadar yetki önceki kişide kalıyor. İki ayrı tarayıcı oturumunda, kabulden sonra her iki tarafın da güncel yetkiyi gördüğünü kontrol ettim.
+**Başka biri sepete ürün eklerse yazdığım not silinir mi?**
 
-### Bağlantı kesildiğinde ikinci sipariş riski
+Bir müşteri “soğansız” yazarken başka biri içecek eklediğinde sepet yenileniyordu. Not alanını ürün satırının sabit kimliğiyle eşleştirdim. Böylece kullanıcı henüz kaydetmediği metni kaybetmeden yazmaya devam edebiliyor.
 
-Bir yanıtın telefona ulaşmaması siparişin mutfağa iletilmediği anlamına gelmiyor. Gönderim ekranında önce mevcut işlemin sonucu sorgulanıyor. Tekrar denemek gerekirse aynı işlem anahtarı kullanılıyor.
+**Siparişi kim gönderebilir?**
 
-## Doğrulama
+Masadaki sorumlu başka birine devir teklif edebiliyor. Karşı taraf kabul edene kadar yetki ilk kişide kalıyor. Kabulden sonra iki telefonun da yeni sorumluyu gösterdiğini ayrı tarayıcı oturumlarında doğruladım.
 
-Ortak sepette düzenleme yetkilerini, eşzamanlı not değişikliklerini ve taslakları yedi Playwright testiyle kontrol ettim. Ayrı bir uçtan uca senaryoda müşterinin QR ile katılmasından mutfak hazırlığına, teslimata ve hesabın kapanmasına kadar tüm akışı doğruladım.
+**Gönderim sırasında bağlantı kesilirse ne olur?**
+
+Telefon yanıtı alamasa da mutfak siparişi almış olabilir. Ekran önce mevcut işlemin sonucunu sorguluyor. Yeniden göndermek gerekirse aynı işlem kimliğini kullanarak ikinci sipariş oluşmasını önlüyor.
+
+## Nasıl doğruladım?
+
+Yedi Playwright testiyle ortak sepetteki düzenleme yetkilerini, eşzamanlı değişiklikleri ve taslakların korunmasını kontrol ettim. Ayrı bir testte müşterinin QR kodla masaya katılmasından mutfağın siparişi hazırlamasına, servise ve hesabın kapanmasına kadar tüm süreci çalıştırdım.
 
 **Teknolojiler** · TypeScript, React, NestJS, PostgreSQL, Prisma, Socket.IO, Playwright
 
-[Diğer çalışmalarım](https://github.com/ErayUlgen)
+[← Tüm projeler](https://github.com/ErayUlgen) · [ShiftSync →](https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/shiftsync.md)

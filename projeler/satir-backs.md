@@ -1,28 +1,31 @@
+[Eray Ülgen](https://github.com/ErayUlgen) / Kodpit Teknoloji · Yazılım stajı
+
 # SATIR BACKS
 
-**Restoran web sitesi ve içerik yönetimi**  
-[Eray Ülgen](https://github.com/ErayUlgen) · Kodpit Teknoloji’de yazılım stajı
+**Restoran web sitesi, dijital menü ve rezervasyon yönetimi**
 
-Bir ziyaretçi menüyü inceleyip rezervasyon isterken restoran çalışanı aynı gün ürünleri güncelleyebilmeli ve gelen talebi görebilmeli. Next.js ile ziyaretçi sayfalarını, Payload CMS ile işletmenin kullanacağı yönetim ekranlarını hazırladım.
+Ziyaretçiler menüyü inceleyip rezervasyon talebi bırakabiliyor. Restoran ekibi de aynı sistemden ürünleri, kampanyaları ve talepleri yönetebiliyor. Kodpit’teki stajımda sitenin ziyaretçi sayfalarını Next.js ile geliştirdim ve içerik yönetimini Payload CMS ile kurdum.
 
-## Aynı sitenin iki kullanıcısı
+![SATIR BACKS ana sayfasında restoranın öne çıkan yemekleri ve menü bağlantısı](../gorseller/satir-backs/anasayfa.png)
 
-| Ziyaretçi | İşletme |
-| --- | --- |
-| Menüde ürün ve kategorilere göz atar. | Ürünleri, kategorileri ve görselleri düzenler. |
-| Kişi sayısı, gün ve saat seçerek rezervasyon talebi bırakır. | Talepleri panelde inceleyip uygunluğa göre yanıtlar. |
-| Mekân bilgilerine ve sipariş seçeneklerine ulaşır. | Kampanya ve içerik bilgilerini günceller. |
+## Menüye yeni bir ürün eklemek
 
-## Bir talep iki kez gönderilirse
+İşletme çalışanı yönetim panelinde ürünün adını, fotoğrafını ve kategorisini güncelliyor. Böylece menüde bir değişiklik yapmak için geliştiricinin site koduna müdahale etmesi gerekmiyor.
 
-Telefonda yanıt gecikince ziyaretçi gönder düğmesine tekrar basabilir. Rezervasyon akışında aynı gönderimin daha önce kaydedilip kaydedilmediği kontrol ediliyor. Talep ikinci kez gelirse sistem mükerrer kayıt oluşturmadan önceki sonucu kullanabiliyor.
+![Menüde fotoğraflarıyla birlikte şırdan, ekmek arası et kavurma ve mercimek çorbası](../gorseller/satir-backs/menu.png)
 
-Form alanlarında hata varsa ziyaretçi eksik bilgileri düzeltebiliyor. Bağlantı sorunu yaşanırsa doldurulan alanlar korunuyor. Formun iletilmesi ile işletmenin rezervasyonu onaylaması ayrı aşamalar.
+*Menü · Öne çıkan ürünlerin her biri ziyaretçiyi ilgili menü bölümüne götürüyor.*
 
-## İçerik yönetimi
+## Rezervasyon talebi ile onay arasındaki fark
 
-Menü, kategori, kampanya ve rezervasyon kayıtlarını aynı yönetim panelinde topladım. Böylece ekip ürün bilgilerini güncellerken uygulamanın kaynak kodunu değiştirmeye ihtiyaç duymuyor.
+Ziyaretçi kişi sayısını, tarihi ve saati seçip iletişim bilgilerini bırakıyor. Restoran ekibi gelen talebi panelde inceleyip uygunluğa göre yanıtlıyor.
+
+![Rezervasyon sayfasında gün, saat, kişi sayısı ve iletişim bilgilerini isteyen boş form](../gorseller/satir-backs/rezervasyon.png)
+
+### Gönder düğmesine iki kez basılırsa
+
+Bağlantı yavaşken aynı talep sunucuya iki kez ulaşabilir. Gönderim daha önce kaydedildiyse önceki sonucu kullanarak ikinci bir kayıt açılmasını önledim. Bağlantı sorunu yaşandığında form alanlarını korudum. Ziyaretçi bilgilerini yeniden yazmadan tekrar deneyebiliyor.
 
 **Teknolojiler** · Next.js, React, TypeScript, Payload CMS, PostgreSQL
 
-[Diğer çalışmalarım](https://github.com/ErayUlgen)
+[← Tüm projeler](https://github.com/ErayUlgen) · [Yapay Zeka Destekli Yaşam Koçu →](https://github.com/ErayUlgen/tezcalismasi)

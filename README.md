@@ -9,14 +9,14 @@ Restoranlarda çalışırken aynı masanın siparişini birkaç kişinin birlikt
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/masora.md"><img src="gorseller/masora/salon.png" width="100%" alt="Masora salon, bahçe ve teras planı"></a>
+      <a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/masora.md"><img src="gorseller/onizleme/masora.jpg" width="100%" alt="Masora salon, bahçe ve teras planı"></a>
       <br>
       <strong><a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/masora.md">Masora</a></strong><br>
       QR sipariş ve ortak sepet<br>
       <sub>React · NestJS · Socket.IO</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/shiftsync.md"><img src="gorseller/shiftsync/takvim.png" width="100%" alt="ShiftSync haftalık vardiya çizelgesi"></a>
+      <a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/shiftsync.md"><img src="gorseller/onizleme/shiftsync.jpg" width="100%" alt="ShiftSync haftalık vardiya çizelgesi"></a>
       <br>
       <strong><a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/shiftsync.md">ShiftSync</a></strong><br>
       Vardiya planlama ve takas<br>
@@ -25,14 +25,14 @@ Restoranlarda çalışırken aynı masanın siparişini birkaç kişinin birlikt
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/satir-backs.md"><img src="gorseller/satir-backs/menu.png" width="100%" alt="SATIR BACKS menüsünde öne çıkan yemekler"></a>
+      <a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/satir-backs.md"><img src="gorseller/onizleme/satir-backs.jpg" width="100%" alt="SATIR BACKS menüsünde öne çıkan yemekler"></a>
       <br>
       <strong><a href="https://github.com/ErayUlgen/ErayUlgen/blob/main/projeler/satir-backs.md">SATIR BACKS</a></strong><br>
       Menü ve rezervasyon yönetimi<br>
       <sub>Next.js · Payload CMS</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ErayUlgen/tezcalismasi"><img src="gorseller/yasam-kocu/analiz.png" width="100%" alt="Yaşam Koçu metin ve fotoğraf giriş ekranı"></a>
+      <a href="https://github.com/ErayUlgen/tezcalismasi"><img src="gorseller/onizleme/yasam-kocu.jpg" width="100%" alt="Yaşam Koçu metin ve fotoğraf giriş ekranı"></a>
       <br>
       <strong><a href="https://github.com/ErayUlgen/tezcalismasi">Yapay Zeka Destekli Yaşam Koçu</a></strong><br>
       Kişisel içerik önerileri<br>
